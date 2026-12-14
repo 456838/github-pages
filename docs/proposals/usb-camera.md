@@ -50,6 +50,7 @@
 
 ## 实施与规划记录
 
+- 2026-12-14，更新共享隐私政策中与 USB Camera 华为应用市场版有关的内容，说明华为结账、已购记录验签、恢复及本地保存的权益信息。
 - 新增提案：`docs/proposals/usb-camera.md`
 - 新增页面：`usb-camera/index.html`
 - 新增页面样式：`css/usb-camera-site.css`
